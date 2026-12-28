@@ -83,6 +83,7 @@ export const siteConfig = {
     { label: "Expertise", href: "#expertise" },
     { label: "Work", href: "#work" },
     { label: "Experience", href: "#experience" },
+    { label: "Publications", href: "#publications" },
     { label: "Contact", href: "#contact" },
   ] as NavItem[],
 
@@ -272,7 +273,7 @@ export const siteConfig = {
       {
         id: "exp-datapixel",
         company: "Data Pixel",
-        role: "AI Product Lead",
+        role: "AI Product Lead · MLense Founder",
         dates: "Nov 2024 – Nov 2025",
         monogram: "D",
         logo: { src: "/logos/companies/data-pixel.png", width: 28, height: 25 },
@@ -312,6 +313,82 @@ export const siteConfig = {
         logo: { src: "/logos/education/atmiya.png", width: 30, height: 34 },
       },
     ] as EducationItem[],
+  },
+
+  recognition: {
+    eyebrow: "WRITING, MEDIA & SPEAKING",
+    heading: "Publications & professional recognition",
+    readLabel: "Read publication",
+    detailsCta: { label: "View full details", href: "/recognition" },
+    articlesHeading: "Technical publications & expert contributions",
+    articles: [
+      {
+        title: "Anthropic’s New Benchmark Shows How Hard It Is to Define a Correct AI Judgment",
+        meta: "The AI Journal · 2026 · Expert contribution",
+        summary: "Expert comments on Anthropic’s TASTE benchmark: why disagreement between experts needs to be understood, not hidden inside one accuracy score.",
+        href: "https://aijourn.com/anthropics-new-benchmark-shows-how-hard-it-is-to-define-a-correct-ai-judgment/",
+      },
+      {
+        title: "How Humans Teach AI What “Correct” Actually Means",
+        meta: "Techstrong AI · 2026 · Authored article",
+        summary: "How annotation decisions set the standard an AI model learns from, and what builds up when unclear cases are left unresolved.",
+        href: "https://techstrong.ai/features/how-humans-teach-ai-what-correct-actually-means/",
+      },
+      {
+        title: "Why Most AI Roadmaps Fail Before the First Model Is Deployed",
+        meta: "TechGrid Media · 2025 · Authored article",
+        summary: "Why AI projects need a defined process, ready data and clear success measures before any model is built.",
+        href: "https://techgrid.media/builder-insights/why-most-ai-roadmaps-fail-before-the-first-model-is-deployed/",
+      },
+      {
+        title: "Annotator Agreement Is the Metric Everyone Skips Before Automating",
+        meta: "Dataconomy · 2024 · Expert contribution",
+        summary: "Why teams should check how consistently people label data before they automate the labelling.",
+        href: "https://dataconomy.com/2024/10/12/dhara-patadia-annotator-agreement-automating/",
+      },
+    ],
+    researchHeading: "Academic research",
+    research: {
+      title: "Multimodal AI for Predicting the Success of Content Creation",
+      meta: "MSc dissertation · 2024",
+      institution: "Queen Mary University of London",
+      // Add the PDF to /public and put its path here to show the "Read dissertation (PDF)" button.
+      pdf: "",
+      href: "https://www.researchgate.net/publication/390806268_Multimodel_AI_for_predicting_the_success_of_Content_Creation",
+    },
+    booksHeading: "Books",
+    books: [
+      { title: "The Unveiled Verses", role: "Author", linkLabel: "View on Amazon", href: "https://www.amazon.in/Unveiled-Verses-Dhara-Patadia/dp/B097ZMHB77" },
+      { title: "Coffee Romance", role: "Compiler", linkLabel: "View on Flipkart", href: "https://www.flipkart.com/coffee-romance/p/itm9f275cf27bb3f" },
+    ],
+    speakingHeading: "Public speaking",
+    speaking: {
+      title: "Invited Panel Speaker – GAISA 6.0 & IISEF 2026",
+      organiser: "All India Council for Robotics & Automation (AICRA)",
+      dateVenue: "9 December 2026 · Bharat Mandapam, New Delhi, India",
+      panel: "The Success Playbook: Real-World Lessons No Classroom Teaches",
+      topic: "The Real World Playbook: Preparing for Life, Career and Entrepreneurship",
+      focus: ["AI in education", "Responsible AI adoption", "Bridging academia and industry", "Entrepreneurship and career readiness"],
+      linkLabel: "Organiser website",
+      href: "https://www.aicra.org/",
+      photoNote: "On-stage commemorative plaque presentation at IISEF 2026, and a photograph with official summit branding at Bharat Mandapam.",
+      photos: [
+        { src: "/images/recognition/iisef-2026-stage.jpg", alt: "Dhara Patadia receiving a commemorative plaque on stage at IISEF 2026" },
+        { src: "/images/recognition/gaisa-6-summit.jpg", alt: "Dhara Patadia beside the GAISA 6.0 summit board at Bharat Mandapam" },
+      ],
+    },
+    mediaHeading: "Media coverage",
+    media: {
+      title: "Dhara Patadia’s Vision Behind MLense",
+      meta: "Taare Zameen Par · April 2026 · Pages 42–43",
+      short: "Two-page magazine feature on MLense, profiling Dhara Patadia as an AI specialist, technology entrepreneur and founder of MLense.",
+      text: "Two-page magazine feature covering AI accessibility, intelligent automation and the development of MLense. The article profiles Dhara Patadia as an AI specialist, technology entrepreneur and founder of MLense.",
+      linkLabel: "Open full-size article",
+      platformLabel: "MLense.com",
+      platformHref: "https://mlense.com",
+      full: "/images/recognition/taare-zameen-par-april-2026.jpg",
+      alt: "Two-page magazine spread titled Dhara Patadia’s Vision Behind MLense",
+    },
   },
 
   contact: {

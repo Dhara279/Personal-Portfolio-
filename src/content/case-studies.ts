@@ -48,7 +48,7 @@ export const caseStudies: CaseStudy[] = [
     summary:
       "Taking a no-code AutoML platform from proof of concept to production launch on Google Cloud in 12 weeks.",
     meta: {
-      role: "AI Product Lead, Data Pixel Ltd",
+      role: "AI Product Lead, Data Pixel Ltd · Founder of MLense",
       timeline: "Nov 2024 – Nov 2025",
       team: "2 developers + a 5-person marketing agency",
       status: "Launched: v1.0 on Google Cloud",
