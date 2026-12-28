@@ -177,7 +177,7 @@ export function MotionManager() {
         // ==========================================
         // ACTIVE NAV HIGHLIGHT (Brief §8.3)
         // ==========================================
-        const sections = ["about", "expertise", "work", "experience", "contact"];
+        const sections = ["about", "expertise", "work", "experience", "publications", "contact"];
         sections.forEach((id) => {
           const sec = document.getElementById(id);
           if (sec) {
