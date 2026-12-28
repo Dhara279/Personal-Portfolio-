@@ -192,7 +192,7 @@ export function Header() {
                   href={item.href}
                   onClick={(e) => handleNavClick(e, item.href)}
                   aria-current={isActive ? "true" : undefined}
-                  className="relative z-10 px-3.5 py-1.5 rounded-full font-body font-semibold text-[length:var(--fs-sm)] text-[var(--ink)] transition-colors duration-200 hover:text-[var(--ink-deep)] focus-visible:bg-[var(--ink)]/[0.07]"
+                  className="relative z-10 px-2.5 lg:px-3.5 py-1.5 rounded-full font-body font-semibold text-[length:var(--fs-sm)] text-[var(--ink)] transition-colors duration-200 hover:text-[var(--ink-deep)] focus-visible:bg-[var(--ink)]/[0.07]"
                 >
                   {item.label}
                 </a>
